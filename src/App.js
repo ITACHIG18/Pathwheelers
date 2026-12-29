@@ -1934,16 +1934,14 @@ function setEmployeeAmount(
 
 
         {showYearModal && (
-          <YearModal
-            newYear={newYear}
-            setNewYear={setNewYear}
-            createYear={createYear}
-            close={() =>
-              setShowYearModal(false)
-            }
-            loading={loading}
-          />
-        )}
+  <YearModal
+    showYearModal={showYearModal}
+    newYear={newYear}
+    setNewYear={setNewYear}
+    createYear={createYear}
+    setShowYearModal={setShowYearModal}
+  />
+)}
 
 
         {showEmployeeModal && (
